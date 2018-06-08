@@ -10,6 +10,29 @@
 
 Палитра:
 
+![](https://github.com/ogamespec/ffv/blob/master/docs/battle_palette.png)
+
+(при этом один из серых цветов, отмеченный кругом, совершает ротацию, для подсветки рамки выбора персонажа)
+
+Спрайты:
+
+![](https://github.com/ogamespec/ffv/blob/master/docs/battle_oam.png)
+
+Верхняя половина отдается под спец-эффекты (вспышки и пр.) и всплывающие цифры урона/лечения. Нижняя половина под персонажей (6 спрайтов на каждого)
+
+BG1 (монстры):
+
+![](https://github.com/ogamespec/ffv/blob/master/docs/battle_bg1.png)
+
+(при этом подсветка уничтоженных монстров также производится через BG1)
+
+BG2 (задний фон):
+
+![](https://github.com/ogamespec/ffv/blob/master/docs/battle_bg2.png)
+
+BG3 (меню):
+
+![](https://github.com/ogamespec/ffv/blob/master/docs/battle_bg1.png)
 
 ## Технические детали: SPC
 
