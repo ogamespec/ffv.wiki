@@ -32,7 +32,7 @@ BG2 (задний фон):
 
 BG3 (меню):
 
-![](https://github.com/ogamespec/ffv/blob/master/docs/battle_bg1.png)
+![](https://github.com/ogamespec/ffv/blob/master/docs/battle_bg3.png)
 
 ## Технические детали: SPC
 
