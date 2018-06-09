@@ -41,6 +41,8 @@ BG2 (задний фон):
 
 ![](https://github.com/ogamespec/ffv/blob/master/docs/battle_bg2.png)
 
+[Battle background list](https://github.com/ogamespec/ffv/wiki/battle-backgrounds)
+
 BG3 (меню):
 
 ![](https://github.com/ogamespec/ffv/blob/master/docs/battle_bg3.png)
