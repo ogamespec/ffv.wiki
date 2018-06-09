@@ -101,12 +101,15 @@
 
 ## 0x1f
 ![](https://github.com/ogamespec/ffv/blob/master/docs/battle_background/031.png)
+
 (последняя битва с Exdeath, когда он трансформируется в большой кусок хаоса. палитра и задний фон искажены, потому что список задников получался через отладчик)
 
 ## 0x20
 ![](https://github.com/ogamespec/ffv/blob/master/docs/battle_background/032.png)
+
 (не уверен что есть в игре, повторяется с 0xc)
 
 ## 0x21
 ![](https://github.com/ogamespec/ffv/blob/master/docs/battle_background/033.png)
+
 (не уверен что есть в игре)
